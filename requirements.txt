@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 pandas
 scikit-learn
 joblib
 numpy
 mlflow
+=======
+flask==2.3.2
+scikit-learn==1.7.2
+pandas
+numpy
+>>>>>>> 1016cff74a2ad629b0479ca752a742e999e454ee
